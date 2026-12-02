@@ -39,6 +39,7 @@ public class CorsConfig {
 
         UrlBasedCorsConfigurationSource source = new UrlBasedCorsConfigurationSource();
         source.registerCorsConfiguration("/api/**", cors);
+        source.registerCorsConfiguration("/actuator/health", cors);
 
         CorsFilter filter = new CorsFilter(source);
         filter.setCorsProcessor(new JsonCorsProcessor(json));
