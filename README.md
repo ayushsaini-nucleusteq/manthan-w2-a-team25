@@ -1,6 +1,10 @@
 # AI-Manthan-Team-25
 
 ExpenseFlow (Track A): expense claims with a policy engine, multi-level approvals, auditor queue, payouts and an append-only audit trail. This repository holds the backend, deployment and docs; the frontend lives separately.
+## Frontend
+
+### Run it (one command)
+npm run dev
 
 ## Backend
 
